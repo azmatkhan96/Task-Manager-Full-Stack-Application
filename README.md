@@ -551,13 +551,3 @@ The following scenarios should be tested:
 **Time Spent:** 6 hour
 
 ---
-
-# 11. Future Improvements
-
-- Refresh token implementation.
-- Password reset functionality.
-- Admin audit logging.
-- Automated backend and frontend tests.
-- Docker-based development environment.
-- Advanced pagination and filtering.
-- Database query performance benchmarking.
